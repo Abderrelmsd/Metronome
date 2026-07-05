@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RepositoryUrl>https://github.com/Abderrelmsd/Metronome</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Abderrelmsd/Metronome</PackageProjectUrl>
+    <PackageId>Metronome</PackageId>
+    <Description>Distributed job/cron scheduling: cron + time zones (Cronos), Postgres advisory locks, per-fire uniqueness, short-term run history. No external scheduler.</Description>
+    <RootNamespace>Metronome</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
+    <PackageReference Include="Cronos" Version="0.13.0" />
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
+
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Metronome.Tests" />
+  </ItemGroup>
+</Project>
