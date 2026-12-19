@@ -7,7 +7,7 @@ It is an in-process scheduler, so there is no external service to operate. Use i
 ## Install
 
 ```bash
-dotnet add package Metronome
+dotnet add package abderrelmsd.Metronome
 ```
 
 ## Quick start
