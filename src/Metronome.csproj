@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Metronome</PackageProjectUrl>
     <PackageId>Metronome</PackageId>
     <Description>Distributed job/cron scheduling: cron + time zones (Cronos), Postgres advisory locks, per-fire uniqueness, short-term run history. No external scheduler.</Description>
+    <PackageTags>dotnet;csharp;scheduler;cron;jobs;postgresql;distributed</PackageTags>
     <RootNamespace>Metronome</RootNamespace>
   </PropertyGroup>
   <ItemGroup>

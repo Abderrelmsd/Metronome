@@ -8,6 +8,11 @@ All notable changes to Metronome are recorded here. The format follows [Keep a C
 
 - GitHub Actions workflow that restores, builds, tests and packs on every push and pull request.
 - `SECURITY.md` and this changelog.
+- Package license (MIT) and tags in the NuGet package metadata.
+
+### Removed
+
+- Names of unreleased packages from the feed mapping in `nuget.config`.
 
 ## [0.1.0]
 
